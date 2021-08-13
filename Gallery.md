@@ -8,6 +8,6 @@
 
 ![nordfox](./images/gallery-nordfox-example.png)
 
-## Hardfox
+## Duskfox
 
-![hardfox](./images/gallery-hardfox-example.png)
+![duskfox](./images/gallery-duskfox-example.png)
