@@ -11,3 +11,7 @@
 ## Duskfox
 
 ![duskfox](./images/gallery-duskfox-example.png)
+
+## Palefox
+
+![palefox](./images/gallery-palefox-example.png)
