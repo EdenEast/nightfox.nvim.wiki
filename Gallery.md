@@ -11,3 +11,7 @@
 ## Palefox
 
 ![palefox](./images/gallery-palefox-example.png)
+
+## Dayfox
+
+![dayfox](./images/gallery-dayfox-example.png)
