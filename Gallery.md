@@ -15,3 +15,11 @@
 ## Dayfox
 
 ![dayfox](./images/gallery-dayfox-example.png)
+
+## Dawnfox
+
+![dawnfox](./images/gallery-dawnfox-example.png)
+
+## Duskfox
+
+![duskfox](./images/gallery-duskfox-example.png)
